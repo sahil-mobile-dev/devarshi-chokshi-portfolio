@@ -1,0 +1,1300 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devarshi Chokshi — Mobile &amp; Frontend Engineer (Freelance)</title>
+  <meta
+    name="description"
+    content="Devarshi Chokshi is a Mobile &amp; Frontend Engineer with 6+ years of experience building React Native, React.js, and Angular apps with Java microservice REST APIs."
+  />
+  <link rel="canonical" href="https://devarshi-chokshi.web.app/" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://devarshi-chokshi.web.app/" />
+  <meta property="og:title" content="Devarshi Chokshi — Mobile &amp; Frontend Engineer" />
+  <meta
+    property="og:description"
+    content="6+ years building reliable web and mobile apps with Angular, React.js, React Native, TypeScript, and Java microservices. Available for freelance projects."
+  />
+  <meta property="og:image" content="[PLACEHOLDER: OG_IMAGE_URL_1200x630]" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Devarshi Chokshi — Mobile &amp; Frontend Engineer" />
+  <meta
+    name="twitter:description"
+    content="Freelance Mobile &amp; Frontend Engineer (Angular, React.js, React Native, Java microservices). Available for new projects."
+  />
+  <meta name="twitter:image" content="[PLACEHOLDER: OG_IMAGE_URL_1200x630]" />
+
+  <!-- Inline SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23B85443'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='Georgia,serif' font-size='28' font-weight='700'%3EDC%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- JSON-LD Person Schema -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Devarshi Chokshi",
+      "jobTitle": "Mobile & Frontend Engineer",
+      "url": "https://devarshi-chokshi.web.app/",
+      "email": "mailto:shahdevarshib@gmail.com",
+      "telephone": "+916352253561",
+      "sameAs": [
+        "https://www.linkedin.com/in/devarshi-shah-27b262128"
+      ],
+      "knowsAbout": [
+        "Angular",
+        "React.js",
+        "React Native",
+        "TypeScript",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Java Microservices",
+        "REST API Integration",
+        "Jest",
+        "React Testing Library",
+        "Datadog"
+      ]
+    }
+  </script>
+
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --surface-alt: #f3efe9;
+      --text: #1c1917;
+      --muted: #57534e;
+      --border: rgba(28, 25, 23, 0.12);
+      --accent: #b85443;
+      --accent-hover: #9e4334;
+      --accent-soft: #f7e9e6;
+      --accent-ink: #ffffff;
+      --focus: #b85443;
+      --shadow: 0 10px 28px -14px rgba(28, 25, 23, 0.12);
+      --radius: 16px;
+      --maxw: 1080px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #131110;
+      --surface: #1c1917;
+      --surface-alt: #24201d;
+      --text: #f5f3ef;
+      --muted: #b8b0a8;
+      --border: rgba(245, 243, 239, 0.14);
+      --accent: #e07a68;
+      --accent-hover: #eb9080;
+      --accent-soft: rgba(224, 122, 104, 0.16);
+      --accent-ink: #131110;
+      --focus: #e07a68;
+      --shadow: 0 12px 32px -14px rgba(0, 0, 0, 0.45);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    /* Skip Link */
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 12px;
+      z-index: 1000;
+      background: var(--accent);
+      color: var(--accent-ink);
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .skip-link:focus {
+      left: 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 22px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.925rem;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    @media (min-width: 820px) {
+      .nav-links {
+        display: flex;
+      }
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 999px;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color 0.18s ease, transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+    }
+
+    .btn-sm {
+      padding: 9px 16px;
+      font-size: 0.875rem;
+    }
+
+    .theme-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    /* Sections */
+    section {
+      padding: 72px 0;
+    }
+
+    .section-divider {
+      border-top: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--text);
+    }
+
+    h2 {
+      font-size: clamp(1.9rem, 3.6vw, 2.5rem);
+      margin-bottom: 14px;
+    }
+
+    .section-lead {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 640px;
+      margin-bottom: 36px;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 84px 0 72px;
+    }
+
+    .availability-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 22px;
+    }
+
+    .availability-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.35rem, 5.2vw, 3.6rem);
+      max-width: 780px;
+      margin-bottom: 20px;
+    }
+
+    .hero-offer {
+      font-size: clamp(1.06rem, 2vw, 1.22rem);
+      color: var(--muted);
+      max-width: 660px;
+      margin-bottom: 28px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+
+    .hero-meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+    }
+
+    .meta-val {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--text);
+    }
+
+    .meta-label {
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    /* Grids */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 26px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 1.12rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* Case Studies */
+    .case-study {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .case-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .case-org {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+
+    .case-study h3 {
+      font-size: 1.45rem;
+    }
+
+    .case-dl {
+      display: grid;
+      gap: 12px;
+    }
+
+    .case-dl dt {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text);
+    }
+
+    .case-dl dd {
+      font-size: 0.94rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .placeholder-tag {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .tag {
+      font-size: 0.8rem;
+      font-weight: 500;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 22px;
+    }
+
+    .skill-group h3 {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    /* Process */
+    .process-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 18px;
+      list-style: none;
+    }
+
+    .process-step {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+
+    .step-num {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: grid;
+      gap: 12px;
+      max-width: 780px;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .faq-q {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      color: var(--text);
+      padding: 18px 20px;
+      font-size: 1rem;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      cursor: pointer;
+    }
+
+    .faq-a {
+      padding: 0 20px 18px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .faq-a[hidden] {
+      display: none;
+    }
+
+    /* Contact */
+    .contact-wrap {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 32px;
+      align-items: start;
+    }
+
+    .contact-links {
+      display: grid;
+      gap: 12px;
+      margin-top: 22px;
+      list-style: none;
+    }
+
+    .contact-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      text-decoration: none;
+      color: var(--text);
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    .contact-links a:hover {
+      border-color: var(--accent);
+    }
+
+    .contact-form {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+      display: grid;
+      gap: 16px;
+    }
+
+    .field {
+      display: grid;
+      gap: 6px;
+    }
+
+    .field label {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font: inherit;
+      font-size: 0.95rem;
+    }
+
+    .form-status {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0 48px;
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *,
+      *::before,
+      *::after {
+        transition: none !important;
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Devarshi Chokshi home">
+        <span class="brand-mark" aria-hidden="true">DC</span>
+        <span>Devarshi Chokshi</span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          id="theme-toggle"
+          class="theme-btn"
+          type="button"
+          aria-label="Toggle light and dark theme"
+          aria-pressed="false"
+        >
+          <span aria-hidden="true" id="theme-icon">☾</span>
+        </button>
+        <a class="btn btn-primary btn-sm" href="#contact">Hire me</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section id="top" class="hero">
+      <div class="container">
+        <div class="availability-pill">
+          <span class="availability-dot" aria-hidden="true"></span>
+          <span>Available for freelance projects</span>
+        </div>
+
+        <h1>Mobile &amp; Frontend Engineer building reliable web and mobile apps.</h1>
+
+        <p class="hero-offer">
+          I help startups and small businesses ship Angular, React.js, and React Native products integrated cleanly
+          with Java microservices and REST APIs — ideal for teams building
+          <span class="placeholder-tag">[DESCRIBE CLIENT PROJECT IN ONE LINE]</span>.
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#contact">Start a project</a>
+          <a class="btn btn-secondary" href="#work">View work</a>
+        </div>
+
+        <div class="hero-meta">
+          <div>
+            <div class="meta-val">6+ Years</div>
+            <div class="meta-label">Production engineering experience</div>
+          </div>
+          <div>
+            <div class="meta-val">Web &amp; Mobile</div>
+            <div class="meta-label">Angular, React.js &amp; React Native</div>
+          </div>
+          <div>
+            <div class="meta-val">API &amp; Quality</div>
+            <div class="meta-label">Java REST APIs, Jest &amp; Datadog</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section-divider">
+      <div class="container">
+        <span class="eyebrow">Services</span>
+        <h2>How I can help your team</h2>
+        <p class="section-lead">Focused freelance engineering across web, mobile, API integration, and code quality.</p>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>Web Development (Angular / React)</h3>
+            <p>Launch responsive, maintainable web apps and dashboards built with TypeScript and clean component architecture.</p>
+          </article>
+          <article class="card">
+            <h3>Mobile Development (React Native)</h3>
+            <p>Ship cross-platform iOS and Android apps from one codebase with smooth navigation and dependable state handling.</p>
+          </article>
+          <article class="card">
+            <h3>API Integration (Java / REST)</h3>
+            <p>Connect your frontend cleanly to Java microservices and REST APIs with typed contracts and graceful error states.</p>
+          </article>
+          <article class="card">
+            <h3>Bug Fixing &amp; Maintenance</h3>
+            <p>Stabilize existing Angular, React, or React Native codebases and resolve production issues with Datadog visibility.</p>
+          </article>
+          <article class="card">
+            <h3>Testing Support</h3>
+            <p>Reduce regressions before every release using practical Jest and React Testing Library test suites.</p>
+          </article>
+          <article class="card">
+            <h3>Frontend Consultation</h3>
+            <p>Get clear architectural guidance, code reviews, and pragmatic delivery plans before committing engineering hours.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE STUDIES -->
+    <section id="work" class="section-divider">
+      <div class="container">
+        <span class="eyebrow">Selected Work</span>
+        <h2>Case studies (NDA-safe)</h2>
+        <p class="section-lead">
+          Enterprise client projects are summarized at a general architectural level to respect confidentiality agreements.
+        </p>
+
+        <div class="grid-2">
+          <!-- Case Study 1 -->
+          <article class="case-study">
+            <div class="case-header">
+              <span class="case-org">TCS · Healthcare Insurance</span>
+            </div>
+            <h3>Optum Health Insurance Web &amp; Mobile Apps</h3>
+            <dl class="case-dl">
+              <div>
+                <dt>Context</dt>
+                <dd>Policyholders needed consistent access to health insurance workflows across both web and mobile channels.</dd>
+              </div>
+              <div>
+                <dt>My Role</dt>
+                <dd>Software Developer building frontend and mobile features and integrating backend REST services.</dd>
+              </div>
+              <div>
+                <dt>Challenge</dt>
+                <dd>Keeping UI behavior, validation, and API error handling aligned across web and mobile applications.</dd>
+              </div>
+              <div>
+                <dt>Solution</dt>
+                <dd>Built modular React.js and React Native components integrated with Java microservices and backed by Jest tests.</dd>
+              </div>
+              <div>
+                <dt>Outcome</dt>
+                <dd><span class="placeholder-tag">[PLACEHOLDER: ADD MEASURABLE OUTCOME OR SCALE]</span></dd>
+              </div>
+            </dl>
+            <div class="tags" aria-label="Tech stack">
+              <span class="tag">React.js</span>
+              <span class="tag">React Native</span>
+              <span class="tag">Java Microservices</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">Jest</span>
+            </div>
+          </article>
+
+          <!-- Case Study 2 -->
+          <article class="case-study">
+            <div class="case-header">
+              <span class="case-org">TCS · Internal Operations</span>
+            </div>
+            <h3>Optum Admin Application</h3>
+            <dl class="case-dl">
+              <div>
+                <dt>Context</dt>
+                <dd>Internal operations teams required an administrative interface to manage workflows and operational records.</dd>
+              </div>
+              <div>
+                <dt>My Role</dt>
+                <dd>Software Developer implementing admin views, form validations, and API-driven workflows.</dd>
+              </div>
+              <div>
+                <dt>Challenge</dt>
+                <dd>Supporting structured administrative tasks reliably while keeping the interface clear for daily users.</dd>
+              </div>
+              <div>
+                <dt>Solution</dt>
+                <dd>Developed clean admin screens and API integrations using <span class="placeholder-tag">[PLACEHOLDER: ADD OPTUM ADMIN STACK]</span>.</dd>
+              </div>
+              <div>
+                <dt>Outcome</dt>
+                <dd><span class="placeholder-tag">[PLACEHOLDER: ADD MEASURABLE OUTCOME]</span></dd>
+              </div>
+            </dl>
+            <div class="tags" aria-label="Tech stack">
+              <span class="tag">[PLACEHOLDER: ADD STACK]</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">GitLab</span>
+            </div>
+          </article>
+
+          <!-- Case Study 3 -->
+          <article class="case-study">
+            <div class="case-header">
+              <span class="case-org">TCS · Public Sector</span>
+            </div>
+            <h3>Uganda Taxation Platform</h3>
+            <dl class="case-dl">
+              <div>
+                <dt>Context</dt>
+                <dd>A national taxation initiative required a structured web portal for digital tax administration workflows.</dd>
+              </div>
+              <div>
+                <dt>My Role</dt>
+                <dd>Software Developer building Angular modules and integrating Java microservice endpoints.</dd>
+              </div>
+              <div>
+                <dt>Challenge</dt>
+                <dd>Translating multi-step statutory rules and conditional validations into a dependable browser workflow.</dd>
+              </div>
+              <div>
+                <dt>Solution</dt>
+                <dd>Engineered reusable Angular components and coordinated REST API contracts with backend microservice teams.</dd>
+              </div>
+              <div>
+                <dt>Outcome</dt>
+                <dd><span class="placeholder-tag">[PLACEHOLDER: ADD MEASURABLE OUTCOME]</span></dd>
+              </div>
+            </dl>
+            <div class="tags" aria-label="Tech stack">
+              <span class="tag">Angular</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Java Microservices</span>
+              <span class="tag">REST APIs</span>
+            </div>
+          </article>
+
+          <!-- Case Study 4 -->
+          <article class="case-study">
+            <div class="case-header">
+              <span class="case-org">Rapidbox · E-Commerce</span>
+            </div>
+            <h3>Rapidbox E-Commerce Website</h3>
+            <dl class="case-dl">
+              <div>
+                <dt>Context</dt>
+                <dd>A direct-to-consumer brand needed a responsive storefront for browsing products and completing purchases.</dd>
+              </div>
+              <div>
+                <dt>My Role</dt>
+                <dd>Frontend Developer building customer-facing storefront screens and interactive shopping flows.</dd>
+              </div>
+              <div>
+                <dt>Challenge</dt>
+                <dd>Delivering a smooth, mobile-friendly shopping experience across different screen sizes and devices.</dd>
+              </div>
+              <div>
+                <dt>Solution</dt>
+                <dd>Implemented responsive Angular views, reusable product UI components, and clean storefront navigation.</dd>
+              </div>
+              <div>
+                <dt>Outcome</dt>
+                <dd><span class="placeholder-tag">[PLACEHOLDER: ADD MEASURABLE OUTCOME]</span></dd>
+              </div>
+            </dl>
+            <div class="tags" aria-label="Tech stack">
+              <span class="tag">Angular</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section-divider">
+      <div class="container">
+        <span class="eyebrow">Skills</span>
+        <h2>Technical toolkit</h2>
+        <p class="section-lead">Technologies and tools I use in day-to-day production delivery.</p>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Frontend</h3>
+            <div class="tags">
+              <span class="tag">Angular</span>
+              <span class="tag">React.js</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Mobile</h3>
+            <div class="tags">
+              <span class="tag">React Native</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Backend / APIs</h3>
+            <div class="tags">
+              <span class="tag">Java Microservices</span>
+              <span class="tag">REST API Integration</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Testing</h3>
+            <div class="tags">
+              <span class="tag">Jest</span>
+              <span class="tag">React Testing Library</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Tools</h3>
+            <div class="tags">
+              <span class="tag">Git</span>
+              <span class="tag">GitLab</span>
+              <span class="tag">Datadog</span>
+              <span class="tag">Claude Code</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section-divider">
+      <div class="container">
+        <span class="eyebrow">About</span>
+        <h2>6+ years shipping production software</h2>
+        <p class="section-lead" style="margin-bottom: 0; max-width: 740px;">
+          I’m Devarshi Chokshi, a Mobile &amp; Frontend Engineer with 6+ years of experience across enterprise
+          healthcare, national taxation, and e-commerce products at TCS and Rapidbox. I focus on writing clean,
+          well-tested Angular, React.js, and React Native code, integrating reliably with Java microservice REST APIs,
+          and communicating clearly so startups and small businesses can launch without surprises.
+        </p>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process" class="section-divider">
+      <div class="container">
+        <span class="eyebrow">Process</span>
+        <h2>How we work together</h2>
+        <p class="section-lead">A straightforward 5-step workflow from initial call to post-launch support.</p>
+
+        <ol class="process-list">
+          <li class="process-step">
+            <div class="step-num">01 · DISCUSS</div>
+            <h3>Align on goals</h3>
+            <p>We review your product scope, user flows, and technical requirements.</p>
+          </li>
+          <li class="process-step">
+            <div class="step-num">02 · ESTIMATE</div>
+            <h3>Clear scope &amp; timeline</h3>
+            <p>You receive a milestone breakdown, timeline, and transparent quote.</p>
+          </li>
+          <li class="process-step">
+            <div class="step-num">03 · BUILD</div>
+            <h3>Iterative development</h3>
+            <p>Clean TypeScript code, API integration, and Jest tests with regular demos.</p>
+          </li>
+          <li class="process-step">
+            <div class="step-num">04 · DELIVER</div>
+            <h3>QA &amp; handoff</h3>
+            <p>Thorough testing, clean Git/GitLab repository, and deployment support.</p>
+          </li>
+          <li class="process-step">
+            <div class="step-num">05 · SUPPORT</div>
+            <h3>Post-launch care</h3>
+            <p>Ongoing bug fixes, monitoring, and feature iterations as you grow.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section-divider">
+      <div class="container">
+        <span class="eyebrow">FAQ</span>
+        <h2>Common questions</h2>
+        <p class="section-lead">Quick answers on pricing, timelines, communication, and confidentiality.</p>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>How do you price freelance projects?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" hidden>
+              I work on fixed-milestone pricing for well-defined scopes or hourly/weekly retainers for ongoing
+              development and maintenance. Typical starting rates are
+              <span class="placeholder-tag">[PLACEHOLDER: ADD RATE / STARTING BUDGET]</span>.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>What is a typical project timeline?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" hidden>
+              Small bug-fix sprints or consultations take a few days, while full web or React Native MVPs typically
+              run <span class="placeholder-tag">[PLACEHOLDER: TYPICAL TIMELINE, e.g., 3–8 weeks]</span> depending on scope and API readiness.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>How do we communicate during the project?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" hidden>
+              You get regular async updates via email or WhatsApp, GitLab/Git pull requests you can review anytime, and
+              scheduled check-in calls in your preferred overlap window.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>Are you comfortable signing an NDA?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" hidden>
+              Yes. Having worked on regulated healthcare and government systems, I treat client code, APIs, and product
+              ideas as strictly confidential and gladly sign NDAs before we begin.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>Do you offer post-launch support and maintenance?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" hidden>
+              Yes — I offer post-launch bug fixing, Jest test coverage, Datadog monitoring support, and feature
+              updates either ad-hoc or on a monthly retainer.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section-divider">
+      <div class="container contact-wrap">
+        <div>
+          <span class="eyebrow">Contact</span>
+          <h2>Let’s build something reliable</h2>
+          <p class="section-lead" style="margin-bottom: 12px;">
+            Share a short brief about your web or mobile project. I reply
+            <span class="placeholder-tag">[PLACEHOLDER: RESPONSE TIME PROMISE, e.g., within 24 hours]</span>.
+          </p>
+
+          <ul class="contact-links">
+            <li>
+              <a href="mailto:shahdevarshib@gmail.com">Email: shahdevarshib@gmail.com</a>
+            </li>
+            <li>
+              <a href="https://wa.me/916352253561" target="_blank" rel="noreferrer">WhatsApp: +91 6352253561</a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/devarshi-shah-27b262128" target="_blank" rel="noreferrer">
+                LinkedIn: Devarshi Chokshi
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <div class="field">
+            <label for="c-name">Your name</label>
+            <input id="c-name" name="name" type="text" required placeholder="Alex Rivera" />
+          </div>
+
+          <div class="field">
+            <label for="c-email">Email address</label>
+            <input id="c-email" name="email" type="email" required placeholder="alex@company.com" />
+          </div>
+
+          <div class="field">
+            <label for="c-type">Project type</label>
+            <select id="c-type" name="type">
+              <option value="Web Development (Angular / React)">Web Development (Angular / React)</option>
+              <option value="Mobile Development (React Native)">Mobile Development (React Native)</option>
+              <option value="API Integration (Java / REST)">API Integration (Java / REST)</option>
+              <option value="Bug Fixing, Testing & Maintenance">Bug Fixing, Testing &amp; Maintenance</option>
+              <option value="Frontend Consultation">Frontend Consultation</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="c-brief">Project brief</label>
+            <textarea
+              id="c-brief"
+              name="brief"
+              rows="4"
+              required
+              placeholder="Tell me what you're building, your timeline, and any existing tech stack..."
+            ></textarea>
+          </div>
+
+          <button id="submit-btn" class="btn btn-primary" type="submit">Send enquiry</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; <span id="year"></span> Devarshi Chokshi · Mobile &amp; Frontend Engineer</span>
+      <span>Client work summarized at an architectural level to respect NDA confidentiality.</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Year
+      document.getElementById('year').textContent = String(new Date().getFullYear());
+
+      // Theme toggle (persisted + system preference)
+      var root = document.documentElement;
+      var toggle = document.getElementById('theme-toggle');
+      var icon = document.getElementById('theme-icon');
+      var saved = localStorage.getItem('dc-theme');
+      var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var initial = saved || (prefersDark ? 'dark' : 'light');
+
+      function applyTheme(theme) {
+        root.setAttribute('data-theme', theme);
+        toggle.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
+        icon.textContent = theme === 'dark' ? '☀' : '☾';
+      }
+
+      applyTheme(initial);
+
+      toggle.addEventListener('click', function () {
+        var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        localStorage.setItem('dc-theme', next);
+        applyTheme(next);
+      });
+
+      // Accessible FAQ accordion
+      var faqButtons = document.querySelectorAll('.faq-q');
+      faqButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var expanded = btn.getAttribute('aria-expanded') === 'true';
+          var answer = btn.nextElementSibling;
+          var symbol = btn.querySelector('span[aria-hidden="true"]');
+          btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+          if (answer) answer.hidden = expanded;
+          if (symbol) symbol.textContent = expanded ? '+' : '−';
+        });
+      });
+
+      // Direct email delivery via FormSubmit (free, no backend needed) with mailto fallback
+      var form = document.getElementById('contact-form');
+      var status = document.getElementById('form-status');
+      var submitBtn = document.getElementById('submit-btn');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('c-name').value.trim();
+        var email = document.getElementById('c-email').value.trim();
+        var type = document.getElementById('c-type').value;
+        var brief = document.getElementById('c-brief').value.trim();
+        var honey = form.querySelector('input[name="_honey"]').value;
+
+        if (honey) return;
+
+        if (!name || !email || !brief) {
+          status.textContent = 'Please fill in your name, email, and project brief.';
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+        status.textContent = '';
+
+        fetch('https://formsubmit.co/ajax/shahdevarshib@gmail.com', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            name: name,
+            email: email,
+            _replyto: email,
+            _subject: 'New Portfolio Enquiry: ' + type + ' (' + name + ')',
+            project_type: type,
+            message: brief,
+            _template: 'table'
+          })
+        })
+          .then(function (res) {
+            if (!res.ok) throw new Error('Network error');
+            return res.json();
+          })
+          .then(function () {
+            status.textContent = 'Enquiry sent! Devarshi will reply to ' + email + ' soon.';
+            form.reset();
+          })
+          .catch(function () {
+            var subject = encodeURIComponent('Freelance Project Enquiry: ' + type + ' — ' + name);
+            var body = encodeURIComponent(
+              'Hi Devarshi,\n\nName: ' + name + '\nEmail: ' + email + '\nProject Type: ' + type + '\n\nBrief:\n' + brief
+            );
+            window.location.href = 'mailto:shahdevarshib@gmail.com?subject=' + subject + '&body=' + body;
+            status.textContent = 'Opening your email app to send directly to shahdevarshib@gmail.com.';
+          })
+          .finally(function () {
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Send enquiry';
+          });
+      });
+    })();
+  </script>
+</body>
+</html>
