@@ -1,0 +1,9 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+client/dist/
+.firebase/
+server/data/
+.DS_Store
+*.log
+.env
