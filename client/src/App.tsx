@@ -6,6 +6,8 @@ import {
   Copy,
   HeartHandshake,
   Linkedin,
+  Mail,
+  MessageCircle,
   Send,
   Sparkles
 } from 'lucide-react';
@@ -32,6 +34,8 @@ const PROJECT_TYPES = [
   'API & Microservice Integration',
   'QA, Maintenance & Consultation'
 ];
+
+const SHOW_ENQUIRY_FORM = false;
 
 export function App() {
   const [selectedStudy, setSelectedStudy] = useState<CaseStudy | null>(null);
@@ -612,97 +616,168 @@ export function App() {
               </div>
             </div>
 
-            <form
-              onSubmit={handleEnquire}
-              className="col-7"
-              style={{
-                display: 'grid',
-                gap: '14px',
-                background: '#ffffff',
-                padding: '28px',
-                borderRadius: '24px',
-                border: '1px solid rgba(38, 31, 29, 0.08)',
-                boxShadow: '0 16px 40px -22px rgba(38, 31, 29, 0.1)'
-              }}
-            >
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
-                {PROJECT_TYPES.map((type) => {
-                  const selected = projectType === type;
-                  return (
-                    <button
-                      key={type}
-                      type="button"
-                      onClick={() => setProjectType(type)}
-                      className="font-mono-tech"
-                      style={{
-                        fontSize: '11.5px',
-                        padding: '8px 13px',
-                        borderRadius: '999px',
-                        cursor: 'pointer',
-                        border: selected ? '1px solid #C26A5A' : '1px solid rgba(38, 31, 29, 0.12)',
-                        background: selected ? '#F6E5E1' : '#faf6f1',
-                        color: selected ? '#C26A5A' : '#6e625d',
-                        fontWeight: selected ? 500 : 400
-                      }}
-                    >
-                      {type}
-                    </button>
-                  );
-                })}
-              </div>
-
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '12px' }}>
-                <input required value={name} onChange={(e) => setName(e.target.value)} placeholder="Your name" style={inputStyle} />
-                <input
-                  required
-                  type="email"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  placeholder="Work email"
-                  style={inputStyle}
-                />
-              </div>
-
-              <select value={timeline} onChange={(e) => setTimeline(e.target.value)} style={inputStyle}>
-                <option value="ASAP (1–2 weeks)">Timeline: ASAP (1–2 weeks)</option>
-                <option value="2–4 weeks">Timeline: 2–4 weeks</option>
-                <option value="1–3 months">Timeline: 1–3 months</option>
-                <option value="Flexible">Timeline: Flexible</option>
-              </select>
-
-              <textarea
-                required
-                rows={3}
-                value={message}
-                onChange={(e) => setMessage(e.target.value)}
-                placeholder="Briefly describe your web app, mobile app, or engineering needs..."
-                style={{ ...inputStyle, resize: 'vertical' }}
-              />
-
-              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '12px', flexWrap: 'wrap', marginTop: '4px' }}>
-                <button type="submit" disabled={submitting} className="pill-btn pill-primary">
-                  {submitting ? 'Preparing...' : 'Send Project Brief'} <Send size={14} />
-                </button>
-
-                {submitResult && (
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
-                    <span style={{ fontSize: '13.5px', color: submitResult.ok ? '#5C7563' : '#C26A5A', fontWeight: 500 }}>
-                      {submitResult.text}
-                    </span>
-                    {submitResult.staticFallback && (
+            {SHOW_ENQUIRY_FORM ? (
+              <form
+                onSubmit={handleEnquire}
+                className="col-7"
+                style={{
+                  display: 'grid',
+                  gap: '14px',
+                  background: '#ffffff',
+                  padding: '28px',
+                  borderRadius: '24px',
+                  border: '1px solid rgba(38, 31, 29, 0.08)',
+                  boxShadow: '0 16px 40px -22px rgba(38, 31, 29, 0.1)'
+                }}
+              >
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
+                  {PROJECT_TYPES.map((type) => {
+                    const selected = projectType === type;
+                    return (
                       <button
+                        key={type}
                         type="button"
-                        onClick={handleCopyBrief}
-                        className="pill-btn pill-ghost"
-                        style={{ padding: '7px 13px', fontSize: '12px' }}
+                        onClick={() => setProjectType(type)}
+                        className="font-mono-tech"
+                        style={{
+                          fontSize: '11.5px',
+                          padding: '8px 13px',
+                          borderRadius: '999px',
+                          cursor: 'pointer',
+                          border: selected ? '1px solid #C26A5A' : '1px solid rgba(38, 31, 29, 0.12)',
+                          background: selected ? '#F6E5E1' : '#faf6f1',
+                          color: selected ? '#C26A5A' : '#6e625d',
+                          fontWeight: selected ? 500 : 400
+                        }}
                       >
-                        <Copy size={13} /> {copiedBrief ? 'Copied!' : 'Copy Brief'}
+                        {type}
                       </button>
-                    )}
+                    );
+                  })}
+                </div>
+
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '12px' }}>
+                  <input required value={name} onChange={(e) => setName(e.target.value)} placeholder="Your name" style={inputStyle} />
+                  <input
+                    required
+                    type="email"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                    placeholder="Work email"
+                    style={inputStyle}
+                  />
+                </div>
+
+                <select value={timeline} onChange={(e) => setTimeline(e.target.value)} style={inputStyle}>
+                  <option value="ASAP (1–2 weeks)">Timeline: ASAP (1–2 weeks)</option>
+                  <option value="2–4 weeks">Timeline: 2–4 weeks</option>
+                  <option value="1–3 months">Timeline: 1–3 months</option>
+                  <option value="Flexible">Timeline: Flexible</option>
+                </select>
+
+                <textarea
+                  required
+                  rows={3}
+                  value={message}
+                  onChange={(e) => setMessage(e.target.value)}
+                  placeholder="Briefly describe your web app, mobile app, or engineering needs..."
+                  style={{ ...inputStyle, resize: 'vertical' }}
+                />
+
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '12px', flexWrap: 'wrap', marginTop: '4px' }}>
+                  <button type="submit" disabled={submitting} className="pill-btn pill-primary">
+                    {submitting ? 'Preparing...' : 'Send Project Brief'} <Send size={14} />
+                  </button>
+
+                  {submitResult && (
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
+                      <span style={{ fontSize: '13.5px', color: submitResult.ok ? '#5C7563' : '#C26A5A', fontWeight: 500 }}>
+                        {submitResult.text}
+                      </span>
+                      {submitResult.staticFallback && (
+                        <button
+                          type="button"
+                          onClick={handleCopyBrief}
+                          className="pill-btn pill-ghost"
+                          style={{ padding: '7px 13px', fontSize: '12px' }}
+                        >
+                          <Copy size={13} /> {copiedBrief ? 'Copied!' : 'Copy Brief'}
+                        </button>
+                      )}
+                    </div>
+                  )}
+                </div>
+              </form>
+            ) : (
+              <div
+                className="col-7"
+                style={{
+                  display: 'grid',
+                  gap: '14px',
+                  background: '#ffffff',
+                  padding: '28px',
+                  borderRadius: '24px',
+                  border: '1px solid rgba(38, 31, 29, 0.08)',
+                  boxShadow: '0 16px 40px -22px rgba(38, 31, 29, 0.1)'
+                }}
+              >
+                <div className="font-mono-tech" style={{ fontSize: '11px', color: '#5C7563', letterSpacing: '0.06em' }}>
+                  DIRECT CHANNELS · REPLIES WITHIN 24 HOURS
+                </div>
+
+                <a
+                  href="mailto:shahdevarshib@gmail.com"
+                  style={contactRowStyle}
+                >
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+                    <span style={{ ...iconBadgeStyle, background: '#F6E5E1', color: '#C26A5A' }}>
+                      <Mail size={16} />
+                    </span>
+                    <div>
+                      <div style={{ fontSize: '12px', color: '#6e625d' }}>Email</div>
+                      <div style={{ fontSize: '15px', fontWeight: 600, color: '#261f1d' }}>shahdevarshib@gmail.com</div>
+                    </div>
                   </div>
-                )}
+                  <ArrowUpRight size={16} color="#6e625d" />
+                </a>
+
+                <a
+                  href="https://wa.me/916352253561"
+                  target="_blank"
+                  rel="noreferrer"
+                  style={contactRowStyle}
+                >
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+                    <span style={{ ...iconBadgeStyle, background: '#E7EFE9', color: '#5C7563' }}>
+                      <MessageCircle size={16} />
+                    </span>
+                    <div>
+                      <div style={{ fontSize: '12px', color: '#6e625d' }}>WhatsApp</div>
+                      <div style={{ fontSize: '15px', fontWeight: 600, color: '#261f1d' }}>+91 6352253561</div>
+                    </div>
+                  </div>
+                  <ArrowUpRight size={16} color="#6e625d" />
+                </a>
+
+                <a
+                  href={PROFILE.linkedin}
+                  target="_blank"
+                  rel="noreferrer"
+                  style={contactRowStyle}
+                >
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+                    <span style={{ ...iconBadgeStyle, background: '#f3ece4', color: '#261f1d' }}>
+                      <Linkedin size={16} />
+                    </span>
+                    <div>
+                      <div style={{ fontSize: '12px', color: '#6e625d' }}>LinkedIn</div>
+                      <div style={{ fontSize: '15px', fontWeight: 600, color: '#261f1d' }}>Devarshi Chokshi</div>
+                    </div>
+                  </div>
+                  <ArrowUpRight size={16} color="#6e625d" />
+                </a>
               </div>
-            </form>
+            )}
           </div>
         </section>
       </main>
@@ -754,6 +829,29 @@ const inputStyle: React.CSSProperties = {
   fontSize: '14px',
   fontFamily: 'inherit',
   outline: 'none'
+};
+
+const contactRowStyle: React.CSSProperties = {
+  display: 'flex',
+  alignItems: 'center',
+  justifyContent: 'space-between',
+  gap: '12px',
+  padding: '14px 16px',
+  borderRadius: '16px',
+  background: '#faf6f1',
+  border: '1px solid rgba(38, 31, 29, 0.08)',
+  textDecoration: 'none',
+  transition: 'border-color 0.2s ease'
+};
+
+const iconBadgeStyle: React.CSSProperties = {
+  width: '38px',
+  height: '38px',
+  borderRadius: '12px',
+  display: 'inline-flex',
+  alignItems: 'center',
+  justifyContent: 'center',
+  flexShrink: 0
 };
 
 export default App;
